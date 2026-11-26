@@ -1,0 +1,3 @@
+# Builder scratch: local smoke-test output never ships with the entry.
+output/
+*.log

@@ -1,0 +1,9 @@
+{
+  "name": "u-hamsyh-funniest-one-line-out-of-office-reply-5490c1c8",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-line out-of-office reply for the make.fun bounty: your email, forwarded to Future Me.",
+  "license": "MIT",
+  "main": "main.ts"
+}
